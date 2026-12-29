@@ -36,28 +36,38 @@
     .bad { color: var(--bad); }
     footer { text-align: center; color: var(--muted); font-size: .9rem; }
   </style>
-
-<style id="site-nav-css">
-.site-nav{position:sticky;top:0;z-index:50;background:#0f2a5c;color:#fff;font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.18)}
-.site-nav .wrap{max-width:1020px;margin:auto;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;padding:.55rem .8rem}
-.site-nav a{color:#dbeafe;text-decoration:none;padding:.38rem .7rem;border-radius:999px;font-weight:700;font-size:.95rem}
-.site-nav a:hover{background:rgba(255,255,255,.14);color:#fff}
-.site-nav a.home{background:#0f766e;color:#fff}
-.site-nav a.current{background:#fff;color:#1e3a8a}
-.site-pager{max-width:960px;margin:0 auto 2.5rem;padding:0 1rem;display:flex;justify-content:space-between;gap:.8rem;font-family:'Cairo','Tajawal',sans-serif}
-.site-pager a{flex:1;text-align:center;background:#1d4ed8;color:#fff;text-decoration:none;font-weight:800;padding:.85rem 1rem;border-radius:14px}
-.site-pager a.prev{background:#e2e8f0;color:#1e3a8a}
-.site-pager span{flex:1}
-@media(max-width:640px){.site-nav a{font-size:.88rem;padding:.32rem .55rem}.site-pager{flex-direction:column}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<nav class="site-nav"><div class="wrap"><a class="home" href="index.html">🏠 الرئيسية</a><a href="unit1.html">الوحدة الأولى</a><a class="current" href="unit2.html">الوحدة الثانية</a><a href="unit3.html">الوحدة الثالثة</a><a href="unit4.html">الوحدة الرابعة</a></div></nav>
+<body data-unit="unit2" data-progress-total="2">
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-in">
+      <a class="brand" href="index.html"><span class="brand-mark">ض</span> الممنوع من الصرف</a>
+      <span class="teacher-badge">إعداد وتقديم: أ. آلاء أحمد</span>
+    </div>
+    <nav class="unit-nav" aria-label="التنقل بين الوحدات">
+      <a class="" href="unit1.html">الوحدة الأولى</a>
+      <a class="active" href="unit2.html">الوحدة الثانية</a>
+      <a class="" href="unit3.html">الوحدة الثالثة</a>
+      <a class="" href="unit4.html">الوحدة الرابعة</a>
+    </nav>
+  </div>
+</div>
+
 <header>
   <div>سلسلة الممنوع من الصرف | الوحدة 2 من 4</div>
   <h1>الممنوع من الصرف لعلّتين: الأعلام الستة والصفات الثلاث</h1>
   <p>إعداد وتقديم: أ. آلاء أحمد</p>
 </header>
+<div class="motivation">
+  <div class="progress-box">
+    <div class="progress-label"><span>تقدم الوحدة الثانية</span><span data-progress-text></span></div>
+    <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+  </div>
+  <div class="points">⭐ نقاطي <strong data-points>0</strong></div>
+  <a class="cert-btn" href="unit4.html#certificate">🏆 شهادة الإتمام</a>
+</div>
+
 
 <div class="container">
   <section class="card">
@@ -138,6 +148,10 @@
     fb.className = 'feedback ' + (score === 3 ? 'ok' : 'bad');
   }
 </script>
-<div class="site-pager"><a class="prev" href="unit1.html">→ السابق: الوحدة الأولى</a><a href="unit3.html">التالي: الوحدة الثالثة ←</a></div>
+<nav class="pager" aria-label="الانتقال بين الوحدات">
+  <a class="prev" href="unit1.html">→ الوحدة الأولى</a>
+  <a class="next" href="unit3.html">الانتقال إلى الوحدة الثالثة ←</a>
+</nav>
+<script src="app.js"></script>
 </body>
 </html>
