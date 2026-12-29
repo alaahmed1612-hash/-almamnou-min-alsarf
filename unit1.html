@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الوحدة الأولى: التأسيس والإعراب وشروط الصرف | الممنوع من الصرف</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --accent: #0f766e;
+      --warn: #b45309;
+      --danger: #b91c1c;
+      --ok: #15803d;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 2rem 1.2rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 .4rem; font-size: 1.8rem; }
+    header p { margin: 0; opacity: .92; font-size: 1rem; }
+    .container { max-width: 960px; margin: 1.5rem auto; padding: 0 1rem 3rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.4rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, .05);
+    }
+    h2 { margin-top: 0; color: var(--primary-dark); font-size: 1.3rem; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .mini {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: .2rem .65rem;
+      border-radius: 999px;
+      font-size: .82rem;
+      font-weight: 700;
+      background: #dbeafe;
+      color: var(--primary-dark);
+    }
+    .lab-controls { display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0; }
+    button {
+      font-family: inherit;
+      border: none;
+      border-radius: 10px;
+      padding: .6rem 1rem;
+      cursor: pointer;
+      font-weight: 700;
+      transition: .2s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-ghost { background: #e2e8f0; color: var(--text); }
+    .result-box {
+      padding: .9rem 1rem;
+      border-radius: 12px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      margin-top: .8rem;
+      font-weight: 600;
+    }
+    .quiz-q { margin-bottom: 1rem; padding-bottom: .8rem; border-bottom: 1px dashed var(--border); }
+    .quiz-q label { display: block; margin: .35rem 0; cursor: pointer; }
+    .feedback { margin-top: .7rem; font-weight: 700; }
+    .ok { color: var(--ok); }
+    .bad { color: var(--danger); }
+    footer { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 2rem; }
+    input[type="text"] {
+      padding: .55rem .8rem;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+      min-width: 220px;
+    }
+    @media print { .no-print { display: none; } }
+  </style>
+
+<style id="site-nav-css">
+.site-nav{position:sticky;top:0;z-index:50;background:#0f2a5c;color:#fff;font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.site-nav .wrap{max-width:1020px;margin:auto;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;padding:.55rem .8rem}
+.site-nav a{color:#dbeafe;text-decoration:none;padding:.38rem .7rem;border-radius:999px;font-weight:700;font-size:.95rem}
+.site-nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+.site-nav a.home{background:#0f766e;color:#fff}
+.site-nav a.current{background:#fff;color:#1e3a8a}
+.site-pager{max-width:960px;margin:0 auto 2.5rem;padding:0 1rem;display:flex;justify-content:space-between;gap:.8rem;font-family:'Cairo','Tajawal',sans-serif}
+.site-pager a{flex:1;text-align:center;background:#1d4ed8;color:#fff;text-decoration:none;font-weight:800;padding:.85rem 1rem;border-radius:14px}
+.site-pager a.prev{background:#e2e8f0;color:#1e3a8a}
+.site-pager span{flex:1}
+@media(max-width:640px){.site-nav a{font-size:.88rem;padding:.32rem .55rem}.site-pager{flex-direction:column}}
+</style>
+</head>
+<body>
+<nav class="site-nav"><div class="wrap"><a class="home" href="index.html">🏠 الرئيسية</a><a class="current" href="unit1.html">الوحدة الأولى</a><a href="unit2.html">الوحدة الثانية</a><a href="unit3.html">الوحدة الثالثة</a><a href="unit4.html">الوحدة الرابعة</a></div></nav>
+<header>
+  <span class="badge">سلسلة الممنوع من الصرف | الوحدة 1 من 4</span>
+  <h1>التأسيس والإعراب وشروط الصرف</h1>
+  <p>إعداد وتقديم: أ. آلاء أحمد</p>
+</header>
+
+<div class="container">
+  <section class="card">
+    <h2>1. ما المقصود بالممنوع من الصرف؟</h2>
+    <p><strong>الممنوع من الصرف</strong> هو الاسم المعرب الذي <strong>لا يُنوَّن</strong>، ويُجرّ بـ <strong>الفتحة نيابةً عن الكسرة</strong> بشرط ألا يكون معرّفاً بـ (أل) ولا مضافاً.</p>
+    <div class="grid-3">
+      <div class="mini"><strong>حالة الرفع</strong><br>يُرفع بالضمة (دون تنوين).<br>مثال: جاءَ <u>أحمدُ</u>.</div>
+      <div class="mini"><strong>حالة النصب</strong><br>يُنصب بالفتحة (دون تنوين).<br>مثال: رأيتُ <u>أحمدَ</u>.</div>
+      <div class="mini"><strong>حالة الجر</strong><br>يُجرّ بالفتحة نيابةً عن الكسرة.<br>مثال: مررتُ بـ<u>أحمدَ</u>.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>2. مختبر فحص شروط الصرف (الجر بالفتحة أم بالكسرة؟)</h2>
+    <p>اختاري حالة الكلمة <strong>(مساجد)</strong> بعد حرف الجر وشاهدي التغيّر الإعرابي:</p>
+    <div class="lab-controls">
+      <button class="btn-primary" onclick="inspectCase('bare')">صلّيتُ في مساجدَ (مجردة)</button>
+      <button class="btn-ghost" onclick="inspectCase('al')">صلّيتُ في المساجدِ (بـ أل)</button>
+      <button class="btn-ghost" onclick="inspectCase('idafa')">صلّيتُ في مساجدِ المدينةِ (مضافة)</button>
+    </div>
+    <div id="labResult" class="result-box">اضغطي على أحد الأمثلة بالأعلى لفحص علامة الجر والسبب.</div>
+  </section>
+
+  <section class="card">
+    <h2>3. اختبار سريع للوحدة الأولى</h2>
+    <form id="quizForm">
+      <div class="quiz-q">
+        <strong>س1: علامة جر الاسم الممنوع من الصرف المجرد من (أل) والإضافة هي:</strong>
+        <label><input type="radio" name="q1" value="a"> الكسرة الظاهرة</label>
+        <label><input type="radio" name="q1" value="b"> الفتحة نيابةً عن الكسرة</label>
+        <label><input type="radio" name="q1" value="c"> الياء</label>
+      </div>
+      <div class="quiz-q">
+        <strong>س2: أي جملة مما يلي تُجرّ فيها كلمة (مدارس) بالكسرة؟</strong>
+        <label><input type="radio" name="q2" value="a"> تعلمتُ في مدارسَ كثيرةٍ.</label>
+        <label><input type="radio" name="q2" value="b"> تعلمتُ في المدارسِ الحديثةِ.</label>
+      </div>
+      <div class="quiz-q">
+        <strong>س3: الاسم الممنوع من الصرف يقبل التنوين في حالة النصب فقط.</strong>
+        <label><input type="radio" name="q3" value="a"> صح</label>
+        <label><input type="radio" name="q3" value="b"> خطأ</label>
+      </div>
+      <button type="button" class="btn-primary" onclick="gradeUnit1()">تحقّق من الإجابات</button>
+      <div id="quizFeedback" class="feedback"></div>
+    </form>
+  </section>
+
+  <section class="card no-print">
+    <h2>4. شهادة إتمام الوحدة الأولى</h2>
+    <input type="text" id="studentName" placeholder="اكتب اسم الطالب/ة هنا" />
+    <button class="btn-primary" onclick="makeCert()">إظهار الشهادة</button>
+    <div id="certBox" class="result-box" style="display:none; text-align:center;"></div>
+  </section>
+
+  <footer>جميع الحقوق محفوظة لـ أ. آلاء أحمد — الوحدة الأولى (الممنوع من الصرف)</footer>
+</div>
+
+<script>
+  function inspectCase(type) {
+    const box = document.getElementById('labResult');
+    if (type === 'bare') {
+      box.innerHTML = 'مساجدَ: اسم مجرور بـ (في) وعلامة جرّه <span class="ok">الفتحة نيابةً عن الكسرة</span>؛ لأنه ممنوع من الصرف ومجرد من (أل) والإضافة.';
+    } else if (type === 'al') {
+      box.innerHTML = 'المساجدِ: اسم مجرور بـ (في) وعلامة جرّه <span class="ok">الكسرة الظاهرة</span>؛ لأنه معرّف بـ (أل) فعاد إلى الصرف.';
+    } else {
+      box.innerHTML = 'مساجدِ: اسم مجرور بـ (في) وعلامة جرّه <span class="ok">الكسرة الظاهرة</span>؛ لأنه مضاف إلى ما بعده (المدينةِ).';
+    }
+  }
+  function gradeUnit1() {
+    const ans = { q1: 'b', q2: 'b', q3: 'b' };
+    let score = 0;
+    for (const k in ans) {
+      const sel = document.querySelector(`input[name="${k}"]:checked`);
+      if (sel && sel.value === ans[k]) score++;
+    }
+    const fb = document.getElementById('quizFeedback');
+    fb.textContent = `نتيجتك: ${score} من 3 — ${score === 3 ? 'ممتازة! أتقنتِ أساسيات الوحدة الأولى.' : 'أحسنتِ المحاولة، راجعي الأمثلة وحاولي مرة أخرى.'}`;
+    fb.className = 'feedback ' + (score === 3 ? 'ok' : 'bad');
+  }
+  function makeCert() {
+
+    const name = document.getElementById('studentName').value.trim() || 'الطالب/ة المتميز/ة';
+const box = document.getElementById('certBox');
+    box.style.display = 'block';
+    box.innerHTML = `<h3>شهادة إنجاز</h3><p>تُشهد المعلمة <strong>أ. آلاء أحمد</strong> بأن الطالب/ة <strong>${name}</strong> قد أتمّ/ت <strong>الوحدة الأولى: التأسيس والإعراب وشروط الصرف</strong>.</p><button class="btn-ghost" onclick="window.print()">طباعة الشهادة</button>`;
+  }
+</script>
+<div class="site-pager"><a class="prev" href="index.html">→ العودة للرئيسية</a><a href="unit2.html">التالي: الوحدة الثانية ←</a></div>
+</body>
+</html>

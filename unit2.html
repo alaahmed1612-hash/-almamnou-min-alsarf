@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الوحدة الثانية: الأعلام والصفات | الممنوع من الصرف</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f5f3ff;
+      --card: #ffffff;
+      --primary: #6d28d9;
+      --primary-dark: #4c1d95;
+      --text: #1e1b4b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --ok: #15803d;
+      --bad: #b91c1c;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Cairo', 'Tajawal', sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; }
+    header { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: #fff; padding: 2rem 1rem; text-align: center; }
+    .container { max-width: 980px; margin: 1.5rem auto; padding: 0 1rem 3rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.4rem; margin-bottom: 1.2rem; box-shadow: 0 4px 16px rgba(76,29,149,.06); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .9rem; }
+    .item { background: #faf5ff; border: 1px solid #e9d5ff; border-radius: 12px; padding: .9rem; }
+    .item strong { color: var(--primary-dark); }
+    .tabs { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1rem; }
+    button { font-family: inherit; border: none; border-radius: 10px; padding: .55rem 1rem; cursor: pointer; font-weight: 700; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-ghost { background: #ede9fe; color: var(--primary-dark); }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .feedback { margin-top: .7rem; font-weight: 700; }
+    .ok { color: var(--ok); }
+    .bad { color: var(--bad); }
+    footer { text-align: center; color: var(--muted); font-size: .9rem; }
+  </style>
+
+<style id="site-nav-css">
+.site-nav{position:sticky;top:0;z-index:50;background:#0f2a5c;color:#fff;font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.site-nav .wrap{max-width:1020px;margin:auto;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;padding:.55rem .8rem}
+.site-nav a{color:#dbeafe;text-decoration:none;padding:.38rem .7rem;border-radius:999px;font-weight:700;font-size:.95rem}
+.site-nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+.site-nav a.home{background:#0f766e;color:#fff}
+.site-nav a.current{background:#fff;color:#1e3a8a}
+.site-pager{max-width:960px;margin:0 auto 2.5rem;padding:0 1rem;display:flex;justify-content:space-between;gap:.8rem;font-family:'Cairo','Tajawal',sans-serif}
+.site-pager a{flex:1;text-align:center;background:#1d4ed8;color:#fff;text-decoration:none;font-weight:800;padding:.85rem 1rem;border-radius:14px}
+.site-pager a.prev{background:#e2e8f0;color:#1e3a8a}
+.site-pager span{flex:1}
+@media(max-width:640px){.site-nav a{font-size:.88rem;padding:.32rem .55rem}.site-pager{flex-direction:column}}
+</style>
+</head>
+<body>
+<nav class="site-nav"><div class="wrap"><a class="home" href="index.html">🏠 الرئيسية</a><a href="unit1.html">الوحدة الأولى</a><a class="current" href="unit2.html">الوحدة الثانية</a><a href="unit3.html">الوحدة الثالثة</a><a href="unit4.html">الوحدة الرابعة</a></div></nav>
+<header>
+  <div>سلسلة الممنوع من الصرف | الوحدة 2 من 4</div>
+  <h1>الممنوع من الصرف لعلّتين: الأعلام الستة والصفات الثلاث</h1>
+  <p>إعداد وتقديم: أ. آلاء أحمد</p>
+</header>
+
+<div class="container">
+  <section class="card">
+    <div class="tabs">
+      <button class="btn-primary" onclick="showTab('alam')">الأعلام الستة</button>
+      <button class="btn-ghost" onclick="showTab('sifat')">الصفات الثلاث</button>
+    </div>
+
+    <div id="alam" class="panel active">
+      <h2>أولاً: الأعلام الممنوعة من الصرف (العلمية + علّة أخرى)</h2>
+      <div class="grid">
+        <div class="item"><strong>1. مؤنث:</strong> فاطمة، مريم، حمزة، غزة.</div>
+        <div class="item"><strong>2. أعجمي:</strong> إبراهيم، إسماعيل، يوسف، باريس.</div>
+        <div class="item"><strong>3. على وزن الفعل:</strong> أحمد، يزيد، أشرف، ينبع.</div>
+        <div class="item"><strong>4. مركّب تركيباً مزجياً:</strong> حضرموت، بعلبك، بيت لحم.</div>
+        <div class="item"><strong>5. مختوم بألف ونون زائدتين:</strong> عثمان، سليمان، رمضان.</div>
+        <div class="item"><strong>6. على وزن (فُعَل):</strong> عُمَر، زُحَل، جُحَا.</div>
+      </div>
+    </div>
+
+    <div id="sifat" class="panel">
+      <h2>ثانياً: الصفات الممنوعة من الصرف (الوصفية + علّة أخرى)</h2>
+      <div class="grid">
+        <div class="item"><strong>1. على وزن (فَعْلان) ومؤنثها (فَعْلى):</strong> عطشان، جوعان، غضبان.</div>
+        <div class="item"><strong>2. على وزن (أَفْعَل):</strong> أكبر، أجمل، أبيض، أفضل.</div>
+        <div class="item"><strong>3. على وزن (فُعال / مَفْعَل) أو (فُعَل):</strong> أُحاد، ثُلاث، مَثنى، أُخَر.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>تدريب تصنيف سريع</h2>
+    <p>اختر السبب الصحيح لمنع كل كلمة من الصرف:</p>
+    <div style="margin-bottom:.8rem;">
+      <strong>1) عمر:</strong>
+      <select id="s1">
+        <option value="">-- اختر --</option>
+        <option value="ok">علم على وزن (فُعَل)</option>
+        <option value="no">علم أعجمي</option>
+        <option value="no2">صفة على وزن أفعل</option>
+      </select>
+    </div>
+    <div style="margin-bottom:.8rem;">
+      <strong>2) عطشان:</strong>
+      <select id="s2">
+        <option value="">-- اختر --</option>
+        <option value="no">علم مختوم بألف ونون</option>
+        <option value="ok">صفة على وزن (فَعْلان)</option>
+        <option value="no2">علم مؤنث</option>
+      </select>
+    </div>
+    <div style="margin-bottom:.8rem;">
+      <strong>3) يزيد:</strong>
+      <select id="s3">
+        <option value="">-- اختر --</option>
+        <option value="ok">علم على وزن الفعل</option>
+        <option value="no">علم مركب مزجي</option>
+        <option value="no2">صفة على وزن فُعَل</option>
+      </select>
+    </div>
+    <button class="btn-primary" onclick="checkUnit2()">تصحيح الإجابات</button>
+    <div id="u2fb" class="feedback"></div>
+  </section>
+
+  <footer>جميع الحقوق محفوظة لـ أ. آلاء أحمد — الوحدة الثانية (الممنوع من الصرف)</footer>
+</div>
+
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+  function checkUnit2() {
+    let score = 0;
+    ['s1','s2','s3'].forEach(id => { if (document.getElementById(id).value === 'ok') score++; });
+    const fb = document.getElementById('u2fb');
+    fb.textContent = `نتيجتك: ${score} من 3`;
+    fb.className = 'feedback ' + (score === 3 ? 'ok' : 'bad');
+  }
+</script>
+<div class="site-pager"><a class="prev" href="unit1.html">→ السابق: الوحدة الأولى</a><a href="unit3.html">التالي: الوحدة الثالثة ←</a></div>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الوحدة الرابعة: المراجعة الشاملة والاختبار النهائي | الممنوع من الصرف</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fff7ed;
+      --card: #ffffff;
+      --primary: #c2410c;
+      --primary-dark: #9a3412;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #fed7aa;
+      --ok: #15803d;
+      --bad: #b91c1c;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Cairo', 'Tajawal', sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; }
+    header { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: #fff; padding: 2rem 1rem; text-align: center; }
+    .container { max-width: 980px; margin: 1.5rem auto; padding: 0 1rem 3rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.4rem; margin-bottom: 1.2rem; box-shadow: 0 4px 16px rgba(154,52,18,.06); }
+    .q { margin-bottom: 1rem; padding-bottom: .8rem; border-bottom: 1px dashed var(--border); }
+    .q label { display: block; margin: .3rem 0; cursor: pointer; }
+    button { font-family: inherit; border: none; border-radius: 10px; padding: .6rem 1.1rem; cursor: pointer; font-weight: 700; background: var(--primary); color: #fff; }
+    button:hover { background: var(--primary-dark); }
+    .btn-ghost { background: #ffedd5; color: var(--primary-dark); }
+    .feedback { margin-top: .8rem; font-weight: 700; font-size: 1.05rem; }
+    .ok { color: var(--ok); }
+    .bad { color: var(--bad); }
+    input[type="text"] { padding: .55rem .8rem; border-radius: 10px; border: 1px solid #fdba74; font-family: inherit; min-width: 220px; }
+    .cert { display: none; text-align: center; background: #fffbeb; border: 2px solid var(--primary); border-radius: 14px; padding: 1.2rem; margin-top: 1rem; }
+    footer { text-align: center; color: var(--muted); font-size: .9rem; }
+    @media print { .no-print { display: none; } }
+  </style>
+
+<style id="site-nav-css">
+.site-nav{position:sticky;top:0;z-index:50;background:#0f2a5c;color:#fff;font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.site-nav .wrap{max-width:1020px;margin:auto;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;padding:.55rem .8rem}
+.site-nav a{color:#dbeafe;text-decoration:none;padding:.38rem .7rem;border-radius:999px;font-weight:700;font-size:.95rem}
+.site-nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+.site-nav a.home{background:#0f766e;color:#fff}
+.site-nav a.current{background:#fff;color:#1e3a8a}
+.site-pager{max-width:960px;margin:0 auto 2.5rem;padding:0 1rem;display:flex;justify-content:space-between;gap:.8rem;font-family:'Cairo','Tajawal',sans-serif}
+.site-pager a{flex:1;text-align:center;background:#1d4ed8;color:#fff;text-decoration:none;font-weight:800;padding:.85rem 1rem;border-radius:14px}
+.site-pager a.prev{background:#e2e8f0;color:#1e3a8a}
+.site-pager span{flex:1}
+@media(max-width:640px){.site-nav a{font-size:.88rem;padding:.32rem .55rem}.site-pager{flex-direction:column}}
+</style>
+</head>
+<body>
+<nav class="site-nav"><div class="wrap"><a class="home" href="index.html">🏠 الرئيسية</a><a href="unit1.html">الوحدة الأولى</a><a href="unit2.html">الوحدة الثانية</a><a href="unit3.html">الوحدة الثالثة</a><a class="current" href="unit4.html">الوحدة الرابعة</a></div></nav>
+<header>
+  <div>سلسلة الممنوع من الصرف | الوحدة 4 من 4</div>
+  <h1>المراجعة الشاملة والتقويم الختامي</h1>
+  <p>إعداد وتقديم: أ. آلاء أحمد</p>
+</header>
+
+<div class="container">
+  <section class="card">
+    <h2>الاختبار الختامي الشامل (على نمط أسئلة الكتاب والوزارة)</h2>
+    <div id="finalQuiz">
+      <div class="q">
+        <strong>1. الجملة التي تشتمل على اسم ممنوع من الصرف مجرور بالفتحة هي:</strong>
+        <label><input type="radio" name="fq1" value="a"> سلّمتُ على عمرَ في المدرسةِ.</label>
+        <label><input type="radio" name="fq1" value="b"> صلّيتُ في المساجدِ الواسعةِ.</label>
+        <label><input type="radio" name="fq1" value="c"> مررتُ بحدائقِ المدينةِ.</label>
+      </div>
+      <div class="q">
+        <strong>2. سبب منع كلمة (أحمد) من الصرف هو:</strong>
+        <label><input type="radio" name="fq2" value="a"> علم مؤنث</label>
+        <label><input type="radio" name="fq2" value="b"> علم على وزن الفعل</label>
+        <label><input type="radio" name="fq2" value="c"> صيغة منتهى الجموع</label>
+      </div>
+      <div class="q">
+        <strong>3. كلمة (مصابيح) ممنوعة من الصرف لأنها:</strong>
+        <label><input type="radio" name="fq3" value="a"> مختومة بألف التأنيث الممدودة</label>
+        <label><input type="radio" name="fq3" value="b"> صفة على وزن أفعل</label>
+        <label><input type="radio" name="fq3" value="c"> على صيغة منتهى الجموع</label>
+      </div>
+      <div class="q">
+        <strong>4. عند تعريف الممنوع من الصرف بـ (أل) فإنه يُجرّ بـ:</strong>
+        <label><input type="radio" name="fq4" value="a"> الكسرة</label>
+        <label><input type="radio" name="fq4" value="b"> الفتحة</label>
+        <label><input type="radio" name="fq4" value="c"> الألف</label>
+      </div>
+      <div class="q">
+        <strong>5. أي مما يلي يُعدّ علماً على وزن (فُعَل)؟</strong>
+        <label><input type="radio" name="fq5" value="a"> عثمان</label>
+        <label><input type="radio" name="fq5" value="b"> زُحَل</label>
+        <label><input type="radio" name="fq5" value="c"> إبراهيم</label>
+      </div>
+      <button onclick="gradeFinal()">إظهار النتيجة النهائية</button>
+      <div id="finalFb" class="feedback"></div>
+    </div>
+  </section>
+
+  <section class="card no-print">
+    <h2>شهادة إتمام سلسلة الممنوع من الصرف</h2>
+    <input type="text" id="fullName" placeholder="أدخل اسم الطالب/ة" />
+    <button onclick="issueFinalCert()">إصدار الشهادة</button>
+    <div id="finalCert" class="cert"></div>
+  </section>
+
+  <footer>جميع الحقوق محفوظة لـ أ. آلاء أحمد — الوحدة الرابعة (المراجعة الشاملة)</footer>
+</div>
+
+<script>
+  let lastScore = 0;
+  function gradeFinal() {
+    const key = { fq1:'a', fq2:'b', fq3:'c', fq4:'a', fq5:'b' };
+    let score = 0;
+    for (const k in key) {
+      const sel = document.querySelector(`input[name="${k}"]:checked`);
+      if (sel && sel.value === key[k]) score++;
+    }
+    lastScore = score;
+    const fb = document.getElementById('finalFb');
+    fb.textContent = `درجتكِ النهائية: ${score} من 5 — ${score >= 4 ? 'أداء رائع! أتقنتِ جميع وحدات الممنوع من الصرف.' : 'نتيجة جيدة، يُنصح بمراجعة الوحدات السابقة لرفع الدرجة.'}`;
+    fb.className = 'feedback ' + (score >= 4 ? 'ok' : 'bad');
+  }
+  function issueFinalCert() {
+    const name = document.getElementById('fullName').value.trim() || 'الطالب/ة المتميز/ة';
+    const box = document.getElementById('finalCert');
+    box.style.display = 'block';
+    box.innerHTML = `<h2>شهادة تفوّق وإنجاز</h2><p>تُشهد المعلمة <strong>أ. آلاء أحمد</strong> بأن الطالب/ة <strong>${name}</strong> قد أنهى/ت بنجاح الوحدات الأربع الكاملة لدرس <strong>الممنوع من الصرف</strong> بدرجة <strong>${lastScore} / 5</strong>.</p><button class="btn-ghost" onclick="window.print()">طباعة الشهادة</button>`;
+  }
+</script>
+<div class="site-pager"><a class="prev" href="unit3.html">→ السابق: الوحدة الثالثة</a><a href="index.html">إنهاء والعودة للرئيسية ←</a></div>
+</body>
+</html>
